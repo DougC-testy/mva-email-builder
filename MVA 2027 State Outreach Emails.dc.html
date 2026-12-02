@@ -260,6 +260,7 @@ a:hover{color:var(--link-hover)}
       <sc-if value="{{ isPre }}" hint-placeholder-val="{{ false }}">
         <div style="margin-top:14px;padding:12px 14px;background:#FFFF49;color:#000000;">Video thumbnail: this image is hosted on musicaviva.com.au, so it renders in Outlook. To use the video’s own opening frame instead, have that still uploaded to the site and I will point the card at it.</div>
       </sc-if>
+      <div style="margin-top:14px;padding:10px 12px;border:1px solid #E0E5E0;background:{{ dataStampBg }};color:#000000;">{{ dataStamp }}</div>
       <div style="margin-top:14px;padding-top:14px;border-top:1px solid #E0E5E0;color:#6b6b6b;">The headers and show photos are wired to their live musicaviva.com.au URLs — copied and downloaded emails carry those, not the preview file paths.</div>
     </div>
 
@@ -1189,6 +1190,42 @@ class Component extends DCLogic {
       const caller = localStorage.getItem('mva-caller-name');
       if (caller) this.setState({ callerName: caller });
     } catch (e) {}
+    this.loadShowData();
+  }
+
+  // ---- Live show dates -------------------------------------------------------
+  // The tour dates and regions come from shows.json, which a daily job rebuilds
+  // from the show pages on musicaviva.com.au. The STATES block above is only the
+  // fallback for when that file cannot be loaded.
+  loadShowData() {
+    const sources = [
+      'https://raw.githubusercontent.com/DougC-testy/mva-email-builder/main/shows.json',
+      'shows.json',
+    ];
+    const valid = (j) => j && j.states && STATE_ORDER.every(c => j.states[c] && j.states[c].primary && Array.isArray(j.states[c].primaryShows));
+    const get = (url) => fetch(url + '?t=' + Date.now(), { cache: 'no-store' })
+      .then(r => (r.ok ? r.json() : null))
+      .then(j => (valid(j) ? j : null))
+      .catch(() => null);
+    Promise.all(sources.map(get)).then(found => {
+      const best = found.filter(Boolean).sort((a, b) => String(b.checked || '').localeCompare(String(a.checked || '')))[0];
+      if (best) this.setState({ data: best.states, dataChecked: best.checked || '', dataFailed: false });
+      else this.setState({ dataFailed: true });
+    });
+  }
+
+  dataStampInfo() {
+    if (this.state.dataFailed) {
+      return { text: 'Could not load the latest show dates. Showing the dates built into this page, which may be out of date. Check dates against the website before sending.', bg: '#FFFF49' };
+    }
+    const checked = this.state.dataChecked ? new Date(this.state.dataChecked) : null;
+    if (!checked || isNaN(checked)) return { text: 'Loading the latest show dates from the website…', bg: 'transparent' };
+    const when = checked.toLocaleDateString('en-AU', { day: 'numeric', month: 'short', year: 'numeric' });
+    const days = (Date.now() - checked.getTime()) / 86400000;
+    if (days > 3) {
+      return { text: 'Show dates were last checked against musicaviva.com.au on ' + when + '. The daily check may have stopped, so check dates against the website before sending.', bg: '#FFFF49' };
+    }
+    return { text: 'Show dates and regions come from musicaviva.com.au, last checked ' + when + '.', bg: 'transparent' };
   }
 
   selectState = (code) => () => this.setState({ stateCode: code, region: null });
@@ -1616,6 +1653,8 @@ class Component extends DCLogic {
       setNotePos: (e) => this.setState({ notePos: e.target.value }),
       noteTop: (this.state.notePos || 'top') === 'top' ? this.noteParas() : [],
       noteBottom: this.state.notePos === 'bottom' ? this.noteParas() : [],
+      dataStamp: this.dataStampInfo().text,
+      dataStampBg: this.dataStampInfo().bg,
       copyEmail: this.copyEmail,
       downloadHtml: this.downloadHtml,
 

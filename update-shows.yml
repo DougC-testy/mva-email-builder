@@ -1,0 +1,34 @@
+name: Update show dates from the website
+
+# Runs every morning (about 5:20am Sydney time) and can also be run by hand
+# from the Actions tab with the "Run workflow" button.
+on:
+  schedule:
+    - cron: "23 18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-shows
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Read tour dates from musicaviva.com.au
+        run: python update_shows.py
+      - name: Save shows.json
+        run: |
+          git config user.name "show-dates-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add shows.json
+          git commit -m "Update show dates from the website" || echo "Nothing to save"
+          git push

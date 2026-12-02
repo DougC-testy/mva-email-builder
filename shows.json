@@ -1,0 +1,623 @@
+{
+ "checked": "2026-12-02T00:38:50Z",
+ "source": "Live In School Tour Dates tables on musicaviva.com.au show pages",
+ "year": 2027,
+ "dateCount": 80,
+ "warnings": [],
+ "states": {
+  "NSW": {
+   "code": "NSW",
+   "primary": "Sydney East & City",
+   "intro": "Below you will find the shows touring REGION. Learn more about them below, and at the bottom of this email you will find pricing and answers to other frequently asked questions.",
+   "team": [
+    "[State Coordinator name, title and direct line]",
+    "1300 663 608",
+    "educationNSW@musicaviva.com.au"
+   ],
+   "primaryShows": [
+    {
+     "slug": "suitcase",
+     "dateline": "2 Jun, 8–9 Jun & 15–16 Jun | Term 2, Weeks 6–8",
+     "isNew": false
+    },
+    {
+     "slug": "gameday",
+     "dateline": "7–11 Jun | Term 2, Week 7",
+     "isNew": false
+    },
+    {
+     "slug": "roots",
+     "dateline": "26 Jul–2 Aug & 5–6 Aug | Term 3, Weeks 2–3",
+     "isNew": true
+    },
+    {
+     "slug": "wireless",
+     "dateline": "30–31 Aug (T3, Week 7) & 20–22 Oct (T4, Week 2)",
+     "isNew": false
+    },
+    {
+     "slug": "lost",
+     "dateline": "1–3 Nov | Term 4, Week 4",
+     "isNew": false
+    }
+   ],
+   "regions": [
+    {
+     "name": "Sydney North & Central Coast",
+     "shows": [
+      {
+       "slug": "rhythmworks",
+       "dateline": "13–19 May | Term 2, Weeks 3–4",
+       "isNew": false
+      },
+      {
+       "slug": "grooves",
+       "dateline": "7–11 Jun | Term 2, Week 7",
+       "isNew": true
+      },
+      {
+       "slug": "moonradio",
+       "dateline": "7–9 Sep & 15–16 Sep | Term 3, Weeks 8–9",
+       "isNew": false
+      },
+      {
+       "slug": "life",
+       "dateline": "20–22 Oct | Term 4, Week 2",
+       "isNew": false
+      }
+     ]
+    },
+    {
+     "name": "Greater Western Sydney",
+     "shows": [
+      {
+       "slug": "rhythmworks",
+       "dateline": "3–12 May | Term 2, Weeks 2–3",
+       "isNew": false
+      },
+      {
+       "slug": "imagination",
+       "dateline": "7–11 Jun | Term 2, Week 7",
+       "isNew": false
+      },
+      {
+       "slug": "water",
+       "dateline": "23–27 Aug | Term 3, Week 6",
+       "isNew": false
+      },
+      {
+       "slug": "roots",
+       "dateline": "18–25 Oct & 28–29 Oct | Term 4, Weeks 2–3",
+       "isNew": true
+      }
+     ]
+    },
+    {
+     "name": "Hunter",
+     "shows": [
+      {
+       "slug": "elcamino",
+       "dateline": "26 Jul–5 Aug | Term 3, Weeks 2–3",
+       "isNew": false
+      },
+      {
+       "slug": "world",
+       "dateline": "19–29 Oct | Term 4, Weeks 2–3",
+       "isNew": false
+      }
+     ]
+    },
+    {
+     "name": "Illawarra & South Coast",
+     "shows": [
+      {
+       "slug": "rhythmworks",
+       "dateline": "20 May–1 Jun | Term 2, Weeks 4–6",
+       "isNew": false
+      },
+      {
+       "slug": "lost",
+       "dateline": "18–29 Oct | Term 4, Weeks 2–3",
+       "isNew": false
+      }
+     ]
+    },
+    {
+     "name": "Mid North Coast",
+     "shows": [
+      {
+       "slug": "wyniss",
+       "dateline": "5–11 Aug | Term 3, Weeks 3–4",
+       "isNew": false
+      },
+      {
+       "slug": "world",
+       "dateline": "1–3 Nov | Term 4, Week 4",
+       "isNew": false
+      }
+     ]
+    },
+    {
+     "name": "North West",
+     "shows": [
+      {
+       "slug": "gameday",
+       "dateline": "31 May–4 Jun | Term 2, Weeks 2–3",
+       "isNew": false
+      },
+      {
+       "slug": "elcamino",
+       "dateline": "18–29 Oct | Term 4, Weeks 2–3",
+       "isNew": false
+      }
+     ]
+    },
+    {
+     "name": "Riverina",
+     "shows": [
+      {
+       "slug": "water",
+       "dateline": "21–25 Jun | Term 2, Week 9",
+       "isNew": false
+      },
+      {
+       "slug": "roots",
+       "dateline": "13–17 Sep | Term 3",
+       "isNew": true
+      }
+     ]
+    },
+    {
+     "name": "South Western Sydney",
+     "shows": [
+      {
+       "slug": "grooves",
+       "dateline": "21–22 Jun (T2) & 1–3 Sep (T3)",
+       "isNew": true
+      },
+      {
+       "slug": "wyniss",
+       "dateline": "26 Jul–4 Aug | Term 3, Weeks 2–3",
+       "isNew": false
+      }
+     ]
+    },
+    {
+     "name": "Western",
+     "shows": [
+      {
+       "slug": "water",
+       "dateline": "3–14 May | Term 2, Weeks 2–3",
+       "isNew": false
+      },
+      {
+       "slug": "life",
+       "dateline": "25 Oct–4 Nov | Term 4, Weeks 3–4",
+       "isNew": false
+      }
+     ]
+    },
+    {
+     "name": "Far North Coast",
+     "shows": [
+      {
+       "slug": "wyniss",
+       "dateline": "5–11 Aug | Term 3, Weeks 3–4",
+       "isNew": false
+      }
+     ]
+    }
+   ]
+  },
+  "VIC": {
+   "code": "VIC",
+   "primary": "Melbourne & Geelong",
+   "intro": "Below you will find the shows touring REGION. Learn more about them below, and at the bottom of this email you will find pricing and answers to other frequently asked questions.",
+   "team": [
+    "[State Coordinator name, title and direct line]",
+    "1300 663 608",
+    "educationVIC@musicaviva.com.au"
+   ],
+   "primaryShows": [
+    {
+     "slug": "life",
+     "dateline": "17–21 May | Term 2",
+     "isNew": false
+    },
+    {
+     "slug": "grooves",
+     "dateline": "26 Jul–3 Aug | Term 3",
+     "isNew": true
+    },
+    {
+     "slug": "imagination",
+     "dateline": "18–19 Aug | Term 3",
+     "isNew": false
+    },
+    {
+     "slug": "gameday",
+     "dateline": "30–31 Aug | Term 3",
+     "isNew": false
+    },
+    {
+     "slug": "rhythmworks",
+     "dateline": "7–8 & 18–19 Oct | Term 4",
+     "isNew": false
+    }
+   ],
+   "regions": [
+    {
+     "name": "Gippsland",
+     "shows": [
+      {
+       "slug": "life",
+       "dateline": "24–26 May | Term 2",
+       "isNew": false
+      }
+     ]
+    },
+    {
+     "name": "Hume",
+     "shows": [
+      {
+       "slug": "gameday",
+       "dateline": "1–6 Sep | Term 3",
+       "isNew": false
+      }
+     ]
+    },
+    {
+     "name": "Loddon Mallee",
+     "shows": [
+      {
+       "slug": "gameday",
+       "dateline": "7–10 Sep | Term 3",
+       "isNew": false
+      }
+     ]
+    },
+    {
+     "name": "Barwon South West",
+     "shows": [
+      {
+       "slug": "rhythmworks",
+       "dateline": "11–15 Oct | Term 4",
+       "isNew": false
+      }
+     ]
+    },
+    {
+     "name": "Grampians",
+     "shows": [
+      {
+       "slug": "rhythmworks",
+       "dateline": "11–15 Oct | Term 4",
+       "isNew": false
+      }
+     ]
+    }
+   ]
+  },
+  "QLD": {
+   "code": "QLD",
+   "primary": "Brisbane, Logan & Gold Coast",
+   "intro": "Below you will find the shows touring REGION. Learn more about them below, and at the bottom of this email you will find pricing and answers to other frequently asked questions.",
+   "team": [
+    "[State Coordinator name, title and direct line]",
+    "1300 663 608",
+    "educationQLD@musicaviva.com.au"
+   ],
+   "primaryShows": [
+    {
+     "slug": "moonradio",
+     "dateline": "10–14 May | Term 2, Week 5",
+     "isNew": false
+    },
+    {
+     "slug": "life",
+     "dateline": "7–11 Jun | Term 2, Week 9",
+     "isNew": false
+    },
+    {
+     "slug": "lost",
+     "dateline": "26–30 Jul | Term 3, Week 3",
+     "isNew": false
+    },
+    {
+     "slug": "imagination",
+     "dateline": "30 Aug–2 Sep | Term 3, Week 8",
+     "isNew": false
+    },
+    {
+     "slug": "water",
+     "dateline": "18–22 Oct | Term 4, Week 3",
+     "isNew": false
+    }
+   ],
+   "regions": [
+    {
+     "name": "Central QLD",
+     "shows": [
+      {
+       "slug": "gameday",
+       "dateline": "15 Jul–4 Aug | Term 3, Weeks 1–4",
+       "isNew": false
+      }
+     ]
+    },
+    {
+     "name": "Darling Downs & South West QLD",
+     "shows": [
+      {
+       "slug": "imagination",
+       "dateline": "23–27 Aug | Term 3, Week 7",
+       "isNew": false
+      }
+     ]
+    },
+    {
+     "name": "Far North QLD",
+     "shows": [
+      {
+       "slug": "gameday",
+       "dateline": "15 Jul–4 Aug | Term 3, Weeks 1–4",
+       "isNew": false
+      }
+     ]
+    },
+    {
+     "name": "Mackay & Whitsundays",
+     "shows": [
+      {
+       "slug": "gameday",
+       "dateline": "15 Jul–4 Aug | Term 3, Weeks 1–4",
+       "isNew": false
+      }
+     ]
+    },
+    {
+     "name": "North Coast",
+     "shows": [
+      {
+       "slug": "life",
+       "dateline": "14–16 Jun | Term 2, Week 10",
+       "isNew": false
+      }
+     ]
+    },
+    {
+     "name": "Northern QLD",
+     "shows": [
+      {
+       "slug": "gameday",
+       "dateline": "15 Jul–4 Aug | Term 3, Weeks 1–4",
+       "isNew": false
+      }
+     ]
+    },
+    {
+     "name": "Mount Isa QLD",
+     "shows": [
+      {
+       "slug": "gameday",
+       "dateline": "15 Jul–4 Aug | Term 3",
+       "isNew": false
+      }
+     ]
+    }
+   ]
+  },
+  "WA": {
+   "code": "WA",
+   "primary": "Perth",
+   "intro": "Below you will find the shows touring REGION. Learn more about them below, and at the bottom of this email you will find pricing and answers to other frequently asked questions.",
+   "team": [
+    "Hannah Lee Tungate, WA State Coordinator, 08 6277 0042",
+    "Kieran Lynch, WA Administration Coordinator, 08 6277 0041",
+    "educationWA@musicaviva.com.au"
+   ],
+   "primaryShows": [
+    {
+     "slug": "elcamino",
+     "dateline": "10–12 May (T2); 12–13 & 26–27 Aug (T3)",
+     "isNew": false
+    },
+    {
+     "slug": "imagination",
+     "dateline": "20–21 May | Term 2, Week 4 | SOLD OUT",
+     "isNew": false
+    },
+    {
+     "slug": "world",
+     "dateline": "8 & 18 Jun | Term 2, Weeks 7 & 8 | SOLD OUT",
+     "isNew": false
+    },
+    {
+     "slug": "grooves",
+     "dateline": "6–10 Sep | Term 3, Week 8",
+     "isNew": true
+    },
+    {
+     "slug": "wyniss",
+     "dateline": "18–22 Oct | Term 4, Week 2",
+     "isNew": false
+    }
+   ],
+   "regions": [
+    {
+     "name": "Albany & Esperance",
+     "shows": [
+      {
+       "slug": "imagination",
+       "dateline": "10–19 May | Term 2",
+       "isNew": false
+      }
+     ]
+    },
+    {
+     "name": "Geraldton & the Coral Coast",
+     "shows": [
+      {
+       "slug": "wyniss",
+       "dateline": "25 Oct–2 Nov | Term 4",
+       "isNew": false
+      }
+     ]
+    },
+    {
+     "name": "Kalgoorlie & the Goldfields",
+     "shows": [
+      {
+       "slug": "world",
+       "dateline": "9–17 Jun | Term 2",
+       "isNew": false
+      }
+     ]
+    },
+    {
+     "name": "Kimberley",
+     "shows": [
+      {
+       "slug": "elcamino",
+       "dateline": "3–7 May | Term 2",
+       "isNew": false
+      }
+     ]
+    },
+    {
+     "name": "South West WA",
+     "shows": [
+      {
+       "slug": "elcamino",
+       "dateline": "16–25 Aug | Term 3",
+       "isNew": false
+      }
+     ]
+    }
+   ]
+  },
+  "SA": {
+   "code": "SA",
+   "primary": "Adelaide",
+   "intro": "Below you will find the shows touring REGION. Learn more about them below, and at the bottom of this email you will find pricing and answers to other frequently asked questions.",
+   "team": [
+    "[State Coordinator name, title and direct line]",
+    "1300 663 608",
+    "educationSA@musicaviva.com.au"
+   ],
+   "primaryShows": [
+    {
+     "slug": "roots",
+     "dateline": "24–28 May | Term 2",
+     "isNew": true
+    },
+    {
+     "slug": "lost",
+     "dateline": "21–24 Jun | Term 2",
+     "isNew": false
+    },
+    {
+     "slug": "wireless",
+     "dateline": "26–30 Jul | Term 3",
+     "isNew": false
+    },
+    {
+     "slug": "grooves",
+     "dateline": "18–22 Oct | Term 4",
+     "isNew": true
+    }
+   ],
+   "regions": [
+    {
+     "name": "Country North",
+     "shows": [
+      {
+       "slug": "wireless",
+       "dateline": "2–6 Aug | Term 3",
+       "isNew": false
+      }
+     ]
+    },
+    {
+     "name": "Country South",
+     "shows": [
+      {
+       "slug": "lost",
+       "dateline": "15–18 Jun | Term 2",
+       "isNew": false
+      }
+     ]
+    },
+    {
+     "name": "Riverland",
+     "shows": [
+      {
+       "slug": "roots",
+       "dateline": "31 May–2 Jun | Term 2",
+       "isNew": true
+      }
+     ]
+    }
+   ]
+  },
+  "TAS": {
+   "code": "TAS",
+   "primary": "Tasmania",
+   "intro": "Below you will find the shows touring REGION. Learn more about them below, and at the bottom of this email you will find pricing and answers to other frequently asked questions.",
+   "team": [
+    "[State Coordinator name, title and direct line]",
+    "1300 663 608",
+    "educationTAS-NT@musicaviva.com.au"
+   ],
+   "primaryShows": [
+    {
+     "slug": "suitcase",
+     "dateline": "6–17 Sep | Term 3",
+     "isNew": false
+    }
+   ],
+   "regions": []
+  },
+  "ACT": {
+   "code": "ACT",
+   "primary": "Canberra & Surrounds",
+   "intro": "Below you will find the shows touring REGION. Learn more about them below, and at the bottom of this email you will find pricing and answers to other frequently asked questions.",
+   "team": [
+    "[State Coordinator name, title and direct line]",
+    "1300 663 608",
+    "educationACT@musicaviva.com.au"
+   ],
+   "primaryShows": [
+    {
+     "slug": "suitcase",
+     "dateline": "17–28 May | Term 2",
+     "isNew": false
+    },
+    {
+     "slug": "imagination",
+     "dateline": "25 Oct–5 Nov | Term 4",
+     "isNew": false
+    }
+   ],
+   "regions": []
+  },
+  "NT": {
+   "code": "NT",
+   "primary": "Northern Territory",
+   "intro": "Below you will find the shows touring REGION. Learn more about them below, and at the bottom of this email you will find pricing and answers to other frequently asked questions.",
+   "team": [
+    "[State Coordinator name, title and direct line]",
+    "1300 663 608",
+    "educationTAS-NT@musicaviva.com.au"
+   ],
+   "primaryShows": [
+    {
+     "slug": "world",
+     "dateline": "17–28 May | Term 2",
+     "isNew": false
+    }
+   ],
+   "regions": []
+  }
+ }
+}
