@@ -329,7 +329,7 @@ a:hover{color:var(--link-hover)}
               <sc-raw-tr><sc-raw-td style="padding:10px 0;border-top:1px solid #000000;">A free Professional Development webinar</sc-raw-td></sc-raw-tr>
               <sc-raw-tr><sc-raw-td style="padding:10px 0;border-top:1px solid #000000;border-bottom:1px solid #000000;">Support to plan your booking and adapt the show to your students’ needs</sc-raw-td></sc-raw-tr>
             </sc-raw-table>
-            <p style="margin:20px 0 0 0;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:25px;mso-line-height-rule:exactly;color:#000000;">{{ diverseSuggestion }}</p>
+            <p style="margin:20px 0 0 0;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:25px;mso-line-height-rule:exactly;color:#000000;">{{ diverseSuggestion }}<sc-for list="{{ suggestedShows }}" as="sg" hint-placeholder-count="0">{{ sg.sep }}<a href="{{ sg.url }}" target="_blank" style="color:#000000;text-decoration:underline;">{{ sg.title }}</a></sc-for></p>
             <p style="margin:16px 0 0 0;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:25px;mso-line-height-rule:exactly;color:#000000;">To talk through which shows suit your students’ needs, call us on <strong>1300 663 608</strong> or reply to this email and we will plan the visit together.</p>
             <p style="margin:26px 0 12px 0;font-family:Arial,Helvetica,sans-serif;font-size:22px;line-height:28px;mso-line-height-rule:exactly;letter-spacing:0.03em;color:#000000;font-weight:bold;">Simple pricing and access</p>
             <sc-raw-table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="width:100%;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:24px;mso-line-height-rule:exactly;color:#000000;">
@@ -1045,6 +1045,10 @@ const STATES = {
   }
 };
 
+// Suggested shows per area for the Diverse Access Needs email: 'STATE|Touring area': [show keys from CATALOG].
+const DIVERSE_PICKS = {
+  'QLD|Brisbane, Logan & Gold Coast': ['imagination', 'lost'],
+};
 const SLUG_LIST = ["elcamino","imagination","world","grooves","wyniss","gameday","life","suitcase","roots","lost","wireless","moonradio","rhythmworks","water"];
 const SLUG_FLAGS = (slug) => { const o = {}; SLUG_LIST.forEach(k => { o['is_' + k] = (k === slug); }); return o; };
 
@@ -1525,8 +1529,13 @@ class Component extends DCLogic {
     }
     this._fileName = ('MVA-In-Schools-2027-' + stateCode + '-' + areaName + '-' + template).replace(/[^A-Za-z0-9-]+/g, '-');
 
-    const suggested = areaShows.slice(0, 2).map(s => (CATALOG[s.slug] || {}).title).filter(Boolean).join(' or ');
-    const diverseSuggestion = 'Shows we would suggest for your students (' + areaName + ', 2027): ' + (suggested || 'we will recommend the right fit for your students');
+    // Suggested shows for the Diverse Access Needs email. An area listed in DIVERSE_PICKS
+    // uses those shows (as long as they still tour there); otherwise the first two by date.
+    const touring = areaShows.map(s => s.slug);
+    const picks = (DIVERSE_PICKS[stateCode + '|' + areaName] || []).filter(k => touring.includes(k));
+    const suggestedSlugs = picks.concat(touring.filter(k => !picks.includes(k))).slice(0, 2);
+    const suggestedShows = suggestedSlugs.map((k, i) => ({ title: (CATALOG[k] || {}).title || '', url: (CATALOG[k] || {}).url || '', sep: i ? ' or ' : '' })).filter(x => x.title);
+    const diverseSuggestion = 'Shows we would suggest for your students (' + areaName + ', 2027): ' + (suggestedShows.length ? '' : 'we will recommend the right fit for your students');
 
     const equalMusicDefault = isRegional;
     this._equalMusicDefault = equalMusicDefault;
@@ -1633,6 +1642,7 @@ class Component extends DCLogic {
       isAssisted,
       shows,
       diverseSuggestion,
+      suggestedShows,
       priceLine: isAssisted
         ? 'Full price is $10.50 per student (minimum of 150 students per concert*).'
         : '$10.50 per student (based on a minimum of 150 students*).',
